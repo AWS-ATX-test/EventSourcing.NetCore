@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TargetFramework>net10.0</TargetFramework>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="Internal\" />
+  </ItemGroup>
+  <ItemGroup>
+    <_ContentIncludedByDefault Remove="out\out\web.config" />
+    <_ContentIncludedByDefault Remove="out\web.config" />
+    <_ContentIncludedByDefault Remove="out\appsettings.Development.json" />
+    <_ContentIncludedByDefault Remove="out\appsettings.json" />
+    <_ContentIncludedByDefault Remove="out\appsettings.Production.json" />
+    <_ContentIncludedByDefault Remove="out\Helpdesk.Api.deps.json" />
+    <_ContentIncludedByDefault Remove="out\Helpdesk.Api.runtimeconfig.json" />
+    <_ContentIncludedByDefault Remove="out\out\appsettings.Development.json" />
+    <_ContentIncludedByDefault Remove="out\out\appsettings.json" />
+    <_ContentIncludedByDefault Remove="out\out\appsettings.Production.json" />
+    <_ContentIncludedByDefault Remove="out\out\Helpdesk.Api.deps.json" />
+    <_ContentIncludedByDefault Remove="out\out\Helpdesk.Api.runtimeconfig.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.2.3" />
+    <PackageReference Include="Marten.AspNetCore" Version="9.23.0" />
+    <PackageReference Include="Marten" Version="9.23.0" />
+    <PackageReference Include="Confluent.Kafka" Version="2.15.0" />
+  </ItemGroup>
+  <!--    <ItemGroup>-->
+  <!--      <ProjectReference Include="..\..\..\Core.WebApi\Core.WebApi.csproj" />-->
+  <!--    </ItemGroup>-->
+</Project>

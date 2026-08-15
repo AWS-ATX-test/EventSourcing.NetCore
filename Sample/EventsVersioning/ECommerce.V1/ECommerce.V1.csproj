@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- Ucomment if you have NuGet published. Set it to the previous major version -->
+    <!-- <PackageValidationBaselineVersion>1.0.0</PackageValidationBaselineVersion>-->
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageId>Ecommerce.V1</PackageId>
+    <TargetFramework>net10.0</TargetFramework>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+  <!--  Catches incompatibility with the NuGet.
+    Read more in: https://devblogs.microsoft.com/dotnet/package-validation/#validation-against-baseline-package-version
+    -->
+  <Sdk Name="Microsoft.DotNet.PackageValidation" Version="1.0.0-preview.5.21302.8" />
+  <!-- You can also use Rosylyn Analyser.
+    Read more in: https://github.com/dotnet/roslyn-analyzers/blob/main/src/PublicApiAnalyzers/PublicApiAnalyzers.Help.md 
+    -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" Version="3.3.4">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+</Project>
